@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.2] - 2026-12-03
+
+### Added
+
+- Support for WoW 12.1.7
+
 ## [0.4.1] - 2026-10-13
 
 ### Added
